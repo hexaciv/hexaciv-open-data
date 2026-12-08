@@ -11,6 +11,8 @@ Licence : [Licence Ouverte 2.0 (Etalab)](LICENCE). Mention de paternité demand�
 | `examen-civique-questions-entrainement-fr-en-ar.csv` | 114 questions d'entraînement à l'examen civique (80 questions de connaissance, 34 mises en situation), chacune en français, anglais et arabe : 342 lignes, une par question et par langue. Colonnes : question, 4 choix, numéro et texte de la bonne réponse, explication, thème, parcours (CSP : carte de séjour pluriannuelle, CR : carte de résident, NAT : naturalisation), intitulé de la question sur la liste publiée par le ministère de l'Intérieur (questions de connaissance), titre et lien de la fiche du ministère qui justifie la réponse. |
 | `examen-civique-centres-tarifs-sources.csv` | 470 centres d'examen civique en France : adresse, opérateur (FEI, CCI Paris Île-de-France), téléphone, site du centre, liens de réservation CCIP. Le tarif n'est renseigné que lorsque le centre le publie (99 centres) ; une cellule vide signifie « tarif non publié ». |
 | `examen-civique-centres-par-departement.csv` | 100 départements : étrangers résidents (Insee RP 2022), nombre de centres FEI et CCIP, étrangers par centre. |
+| `examen-civique-centres-par-commune-insee.csv` | 282 communes qui accueillent au moins un centre d'examen civique agréé (463 centres) : code Insee de la commune, codes postaux, département, région, nombre de centres (total, réseau CCI Paris Île-de-France, réseau France Éducation international, niveau « vérifié »), date du relevé source, date de dernière vérification par Hexaciv. Dérivé du recensement du 10 octobre 2026 (voir ci-dessous). |
+| `examen-civique-centres-par-departement-recensement-2026-10.csv` | 103 départements (dont outre-mer) : nombre de centres agréés, nombre de communes avec un centre, répartition par réseau. Même source que le fichier par commune. |
 
 ## Questions d'entraînement : ce qu'elles sont
 
@@ -27,6 +29,13 @@ Licence : [Licence Ouverte 2.0 (Etalab)](LICENCE). Mention de paternité demand�
 - Étrangers résidents : Insee, recensement de la population 2022.
 
 Les tarifs et adresses peuvent changer : vérifiez auprès du centre avant de réserver. Aucune garantie de réussite ni de prix.
+
+## Centres par commune (recensement du 10 octobre 2026)
+
+- Source : Examen Civique France, « Centres d'examen civique agréés en France : recensement au 10 octobre 2026 », https://www.data.gouv.fr/datasets/centres-dexamen-civique-agrees-en-france-recensement-au-10-octobre-2026, mise à jour du 10 octobre 2026, Licence Ouverte 2.0. Hexaciv a regroupé les 463 lignes par commune et par département ; la colonne `source` de chaque ligne reprend cette mention.
+- Codes Insee : API Découpage administratif (https://geo.api.gouv.fr), par code postal ; pour les codes postaux CEDEX ou d'entreprise, par nom de commune dans le département.
+- Date de dernière vérification : colonne `date_derniere_verification` (7 décembre 2026).
+- Contenu : aucune donnée personnelle, aucune question d'examen.
 
 ## Versions en ligne
 
